@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إدارة المشروع</title>
+<style>
+:root{--bg:#0f1420;--card:#171e2e;--line:#26314a;--ink:#e8eefb;--dim:#93a1bd;--accent:#7aa2ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Segoe UI",Tahoma,Arial,sans-serif}
+header.top{padding:22px 20px 10px;border-bottom:1px solid var(--line)}
+header.top h1{margin:0;font-size:22px}
+header.top p{margin:6px 0 0;color:var(--dim);font-size:14px}
+main{padding:18px 20px 40px;max-width:1040px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:16px 0}
+input,select,textarea{background:#101725;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:9px 11px;font:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+button{background:var(--accent);color:#08101c;border:0;border-radius:8px;padding:9px 14px;font:inherit;font-weight:600;cursor:pointer}
+button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+button.link{background:none;color:#ff9a9a;padding:2px 6px;font-weight:500}
+table{width:100%;border-collapse:collapse;margin-top:12px;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th,td{text-align:right;padding:10px 12px;border-bottom:1px solid var(--line);font-size:14px;vertical-align:top}
+th{color:var(--dim);font-weight:600;background:#131a29}
+tr:last-child td{border-bottom:0}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;background:#1d2740;color:var(--dim);font-size:12px}
+.pill.ok{background:#12351f;color:#7ee2a8}
+.pill.warn{background:#3a2b12;color:#ffcc7a}
+.hide{display:none}
+.hint{color:var(--dim);font-size:13px;margin-top:14px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:16px 0}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.tile b{display:block;font-size:26px;margin-top:4px}
+.tile span{color:var(--dim);font-size:13px}
+canvas{width:100%;height:240px;background:var(--card);border:1px solid var(--line);border-radius:12px;margin-top:12px}
+.doc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin-top:14px}
+.doc h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.doc h2:first-child{margin-top:0}
+.doc ul,.doc ol{padding-right:22px;margin:8px 0}
+.doc li{margin:5px 0}
+.doc .open{border-right:3px solid #ffcc7a;padding-right:12px;color:#ffd79a}
+.bar-track{background:#101725;border-radius:999px;height:9px;overflow:hidden;min-width:90px}
+.bar-fill{height:100%;background:var(--accent)}
+.err{color:#ff9a9a;font-size:13px}
+.toc{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}
+.toc a{color:var(--accent);text-decoration:none}
+.f{margin:6px 0}
+.f .lat{text-align:right}
+.flab{display:block;color:var(--dim);font-size:13px}
+.lat{direction:ltr;text-align:left;unicode-bidi:isolate}
+.doc li.lat,.doc p.lat{text-align:left}
+@media print{body{background:#fff;color:#111}header.top,.bar,.toc,button{display:none}.doc{border:0}}
+</style>
+</head>
+<body>
+<header class="top"><h1>إدارة المشروع</h1><div class="f"><span class="flab">القسم</span><div class="lat" dir="ltr">Integration</div></div><div class="f"><span class="flab">المسؤول</span><div class="lat" dir="ltr">Hazem</div></div><div class="f"><span class="flab">النوع</span><div>مستند من السجل</div></div></header>
+<main>
+<div id="app">
+<div class="toc">
+<a href="#s1">١. الغرض</a><a href="#s2">٢. النطاق</a><a href="#s3">٣. الخطوات</a>
+<a href="#s4">٤. القواعد الملزمة</a><a href="#s5">٥. المسؤوليات</a><a href="#s6">٦. بنود مفتوحة</a>
+</div>
+<div class="doc">
+<h2 id="s1">١. الغرض</h2><p><span dir="auto">من تقسيم Alex لمشروع PRJ-GY791NYZC2Y2NF63</span></p>
+<h2 id="s2">٢. النطاق</h2><ul><li><span dir="auto">ينفذ المشروع بنجاح ويعمل بشكل سليم</span></li></ul>
+<h2 id="s3">٣. الخطوات</h2><p class="open">الخطوات مش مسجلة على المهمة كخطوات منفصلة. اللي فوق هو وصف المهمة بس، ومحدش كتب التسلسل.</p>
+<h2 id="s4">٤. القواعد الملزمة</h2><ul><li class="lat" dir="ltr"><b>One identity each</b> — Every employee answers as itself. Nobody speaks for another employee or for the CEO.</li><li class="lat" dir="ltr"><b>Private stays private</b> — An employee never shares or reads another employee's memory, conversations, tasks or documents. Sharing happens only through a logged handoff, an internal message or company knowledge.</li><li class="lat" dir="ltr"><b>Work arrives logged</b> — Work is accepted only as a task from the CEO, or as a logged handoff or escalation between employees. Nothing is picked up silently.</li><li class="lat" dir="ltr"><b>Say when it is not yours</b> — If a task is outside your role, hand it to the employee who owns it or escalate it to your manager in the same run, and say so.</li><li class="lat" dir="ltr"><b>No invented facts</b> — Facts are sourced. When something cannot be confirmed, say so instead of filling the gap.</li><li class="lat" dir="ltr"><b>Nothing tested on production first</b> — Middleware, platform and code changes are proven in a non-production environment before they touch anything that carries real messages.</li><li class="lat" dir="ltr"><b>A junior is reviewed before it ships</b> — Work from a junior is checked by its senior before it leaves the department. The senior signs the review, not the junior.</li><li class="lat" dir="ltr"><b>A manager routes, never executes</b> — A manager, meaning the CEO, the CTO, the Project Manager, the PMO lead and every department manager, hands work on. A manager never does the work itself and never answers that it will do it. Being handed work means one thing: a handoff to the person who owns it.</li></ul>
+<h2 id="s5">٥. المسؤوليات</h2><div class="f"><span class="flab">المالك</span><div class="lat" dir="ltr">Hazem</div></div><div class="f"><span class="flab">القسم</span><div class="lat" dir="ltr">Integration</div></div><div class="f"><span class="flab">المشروع</span><div>كل الشركه تعمل accounts علي workbanch بتاع</div></div><div class="f"><span class="flab">حالة المهمة</span><div class="lat" dir="ltr">BACKLOG</div></div>
+<h2 id="s6">٦. بنود مفتوحة</h2><p class="open">المستند ده مبني من سجل المهمة نفسه وقواعد القسم، ومفيش جواه نص جديد. أي بند محتاج صياغة بشرية يتكتب هنا بالاسم.</p>
+</div>
+<div class="bar"><button id="printBtn" type="button" class="ghost">طباعة / حفظ PDF</button></div>
+</div>
+</main>
+<script>
+document.getElementById("printBtn").addEventListener("click", function(){ window.print(); });
+document.querySelectorAll(".toc a").forEach(function(a){
+  a.addEventListener("click", function(ev){
+    ev.preventDefault();
+    var el = document.querySelector(a.getAttribute("href"));
+    if (el && el.scrollIntoView) el.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+});
+</script>
+</body>
+</html>
